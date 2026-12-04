@@ -4,8 +4,8 @@
 
 ## Modelo Conceitual do Projeto
 
-![Modelo conceitual](assets/images/imagem_modelo_conceitual.png)
+![Modelo conceitual](Projeto_Gerenciamento_Alunos/assets/images/imagem_modelo_conceitual.png)
 
 ## Modelo Relacional - Gerenciamento de Alunos
 
-![Modelo relacional](assets/images/imagem_modelo_relacional_gerenciamento_alunos.png)
+![Modelo relacional](Projeto_Gerenciamento_Alunos/assets/images/imagem_modelo_relacional_gerenciamento_alunos.png)
