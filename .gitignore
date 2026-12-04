@@ -1,0 +1,54 @@
+# ==========================================
+# 1. AMBIENTES VIRTUAIS PYTHON
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# 2. CREDENCIAIS E VARIÁVEIS DE AMBIENTE
+# ==========================================
+.env
+.env.*
+*.pem
+*.key
+
+# ==========================================
+# 3. CACHE E COMPILADOS DO PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# ==========================================
+# 4. FLASK E LOGS LOCAIS
+# ==========================================
+instance/
+.webassets-cache
+*.log
+
+# ==========================================
+# 5. BANCOS LOCAIS E DUMPS PESADOS
+# ==========================================
+# Nota: Arquivos .sql (DDL/DML) NÃO são ignorados para serem versionados!
+*.sqlite3
+*.db
+*.dump
+*.backup
+
+# ==========================================
+# 6. IDEs, EDITORES E SISTEMA (LINUX / WSL)
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
